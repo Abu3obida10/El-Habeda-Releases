@@ -1,7 +1,13 @@
 {
-  "versionCode": 2043,
-  "versionName": "1.9.2",
-  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Releases/releases/download/v1.9.2/elhabeda-1.9.2.apk",
-  "sha256": "a3daedeb784cacfd16d7620364f6382aa32e602c397ae54f31e2251b15db91a5",
-  "changelog": ["الغرف أونلاين شغالة: سيرفر الغرف جاهز ومكتوب في الخانة تلقائي"]
+  "versionCode": 2044,
+  "versionName": "1.9.3",
+  "apkUrl": "https://github.com/Abu3obida10/El-Habeda-Releases/releases/download/v1.9.3/elhabeda-1.9.3.apk",
+  "sha256": "32ca3244b95f73e3d4510803d9d66bf2a81318d55dfe0de3e3cf88f2ca7ab179",
+  "changelog": [
+    "حسابات: سجّل بـ Google أو بالإيميل واختار اسم مستخدم",
+    "احفظ تقدمك على حسابك واستعده من الإعدادات > حسابي",
+    "اسم المستخدم بيظهر في الغرف تلقائي",
+    "شاشة \"الجديد\" بتظهر بعد كل تحديث",
+    "زر التحديث بيعرض التغييرات قبل التحميل"
+  ]
 }
